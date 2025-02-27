@@ -1,0 +1,115 @@
+/* colors */
+
+:root {
+  --post-color: #393b3b;
+  --viewers-info: #b1b3b6;
+  --add-comment: #181818;
+  --border-color: #4c4949;
+  --input-comment: #0a0a0a;
+  --post-buttons: #201e1e;
+  --dropdown-bg:  #212529;
+  --header-color: #393839;
+  --ideaHive-color: #fcd615;
+}
+
+/* *GENERAL CSS */
+body {
+  padding-top: 78px;
+}
+
+/* extra large screens, tv */
+@media screen and (min-width: 1201px) {
+  .middle-header {
+    margin: 0 30px 0 96px;
+    width: max(30vw, 640px);
+  }
+  #post {
+    width: 75%;
+  }
+  body {
+    margin-left: 270px;
+  }
+}
+
+/* desktop, large screens */
+@media screen and (min-width: 961px) and (max-width: 1200px) {
+  .middle-header {
+    width: 100%;
+    margin: 0 46px 0 22px;
+  }
+  #post {
+    width: 80%;
+  }
+  aside {
+    display: none;
+  }
+  .toast {
+    max-width: 210px;
+    width: 100%;
+  }
+}
+
+/* small screens, laptops */
+@media screen and (min-width: 769px) and (max-width: 960px) {
+  .middle-header {
+    width: 100%;
+    margin: 0 28px 0 14px;
+  } 
+  #post {
+    width: 100%;
+  }
+  .hide, article, aside {
+    display: none;
+  }
+
+}
+
+/* ipads, tablets */
+@media screen and (min-width: 481px) and (max-width: 768px) {
+  .middle-header {
+    width: 100%;
+    margin-right: 12px;
+  } 
+  .hide, article, aside {
+    display: none;
+  }
+  #post {
+    width: 100%;
+  }
+}
+
+/* mobile devices */
+@media screen and (min-width: 320px) and (max-width: 480px) {
+  .middle-header {
+    margin-right: 12px;
+  } 
+  .hide, .create-post-text, aside, article, .post-upvotes, .live-chat {
+    display: none;
+  }
+  #create-post-button {
+    margin-right: -12px;
+  }
+  #post {
+    width: 100%;
+  }
+  .create-event-button {
+    bottom: -54px
+  } 
+  .hide-admin-text {
+    display: none;
+  }
+
+}
+
+@media screen and (max-width: 319px) {
+  aside {
+    display: none;
+  }
+  #post {
+    width: 100%;
+  }
+
+}
+
+
+/* END OF RESPONSIVE  */

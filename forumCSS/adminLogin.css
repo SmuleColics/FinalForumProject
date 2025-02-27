@@ -1,0 +1,79 @@
+:root {
+  --body-color: #4a4a4a;
+  --form-color: #1c1c1c;
+  --input-color: #6d6d6d;
+}
+
+body {
+  height: 100vh;
+  background-color: var(--body-color);
+}
+
+#admin-forum { 
+  width: 100%;
+  max-width: 430px;
+  padding: 32px;
+  background-color: var(--form-color);
+  box-shadow: 10px 10px 7px var(--input-color);
+  
+}
+
+.input {
+
+  border: none;
+
+}
+
+a {
+  text-decoration: none;
+}
+
+h2 {
+  font-size: 28px;
+}
+
+.form-control {
+  box-shadow: inset 4px 4px 3px #e1d8d8;
+}
+
+.went-wrong {
+  font-size: 12px;
+}
+
+.material-symbols-outlined {
+  left: 90%;
+  bottom: 13%;
+}
+
+
+@media screen and (min-width: 768px) {
+  .code-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin-bottom: 16px;
+  }
+
+  .code-form input {
+    width: 50px;
+  }
+
+
+}
+
+@media screen and (max-width: 767px) and (min-width: 320px) {
+  .code-container {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 10px;
+    flex-wrap: nowrap;
+    margin-bottom: 16px;
+  }
+  .code-form input {
+    width: 50px;
+  }
+  #eye-icon-signup {
+    top: 54%;
+    left: 88%;
+  }
+
+}  

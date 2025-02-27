@@ -1,0 +1,152 @@
+
+main .col {
+  background-color: var(--post-color);
+}
+
+main img {
+  width: 28px;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+  color: #fff;
+}
+
+a:hover {
+  color: #fff;
+}
+
+.underline:hover {
+  text-decoration: underline;
+}
+
+.post-header {
+  font-size: 20px;
+}
+
+.post-button {
+  background-color: var(--post-buttons);
+}
+
+.small {
+  font-size: 13px;
+  color: white;
+}
+
+.medium {
+  font-size: 15px;
+}
+
+.large {
+  font-size: 18px;
+}
+
+.viewers-info {
+  color: var(--viewers-info);
+}
+
+.post-info {
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.post-left-buttom {
+  margin-top: -5px;
+}
+
+.btn-group img {
+  width: 16px;
+} 
+
+.pfp {
+  width: 32px;
+}
+
+.add-comment {
+  background-color: var(--add-comment);
+  border: 1px solid var(--border-color);
+}
+
+.input-add-comment {
+  background-color: var(--input-comment);
+}
+
+.dropdown-menu {
+  background-color: var(--dropdown-bg);
+}
+
+.first-comment, .second-comment, .third-comment {
+  border: 1px solid var(--border-color);
+}
+
+.first-post {
+  margin-right: 2%;
+}
+
+
+#second-post {
+  margin-top: -10px;
+}
+
+/* ? START OF RECENT POST TOAST */
+.toast {
+  max-width: 250px;
+  width: 100%;
+  min-width: 100px;
+  background-color: #000;
+  margin-top: 40px;
+  text-overflow: ellipsis;
+}
+
+.toast-header {
+  background-color: #000;
+}
+
+.xsm {
+  font-size: 12px;
+}
+
+.toast-body {
+  margin-top: -14px;
+}
+
+.end-of-post p  {
+  font-size: 24px;
+}
+
+.toast-body .top-post {
+  margin-top: -10px;
+}
+
+
+/* ? START OF RECENT POST TOAST */
+
+/* ? START OF LIVE FORUM WEBSITE */
+
+.img-live {
+  font-weight: 400;
+  font-size: 10px;
+  left: 3px;
+  bottom: -7px;
+  background-color: #ff0000;
+  padding: 1px 4px;
+}
+
+
+#live {
+  right: 8px;
+  top: 8px;
+  font-weight: 400;
+  background-color: #ff0000;
+}
+
+.landmark-icon {
+  border: 2px solid var(--ideaHive-color);
+}
+
+
+/* ? END OF LIVE FORUM WEBSITE */

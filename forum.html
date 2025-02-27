@@ -1,0 +1,1156 @@
+<!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iHive Home</title>
+    <!--START BOOTSTRAP LINK SCRIPT -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+    <!-- <link href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css" rel="stylesheet"> -->
+    <!--END BOOTSTRAP LINK SCRIPT -->
+    <!-- START FONT AWESOME LINK -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- END FONT AWESOME LINK -->
+    <!-- START GOOGLE FONT LINK -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- END GOOGLE FONT LINK -->
+    <link rel="stylesheet" href="forumCSS/forumHeader.css">
+    <link rel="stylesheet" href="forumCSS/forumMain.css">
+    <link rel="stylesheet" href="forumCSS/forumResponsive.css"> 
+    <link rel="icon" href="forumPictures/ideaHive-removebg-preview.png">  
+  </head>
+  <body class="bg-dark">
+
+    <header class="navbar navbar-dark fixed-top bg-dark border-bottom">
+      <div id="nowrap" class="container-fluid d-flex flex-nowrap">
+
+        <div class="left-header align-items-center d-flex flex-nowrap"> 
+
+          <button id="bars-button" type="button" class="btn text-light d-xl-none" data-bs-toggle="offcanvas" data-bs-target="#offcanvas">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+
+          <div class="forum-logo-name"  data-bs-toggle="tooltip" data-bs-placement="bottom" title="Go to iHive home" data-bs-custom-class="custom-tooltip">
+            <a href="forum.html" class=" d-flex flex-nowrap">
+              <img id="iHive-logo" class="navbar-brand" src="forumPictures/ideaHive-removebg-preview.png" alt="iHive Logo">
+              <span id="iHive-text" href="#" class="navbar-brand hide ">iHive</span>
+            </a>
+          </div>
+
+        </div>
+
+        <div class="d-flex middle-header align-items-center position-relative">
+          <i class="fa-solid fa-magnifying-glass position-absolute ps-2"></i>
+          <input class="form-control flex-grow-1" type="text" id="search-bar" name="search-bar" placeholder="Search iHive">
+        </div>
+
+        <div class="right-header text-light d-flex flex-nowrap align-items-center me-2">
+
+          <button id="create-post-button" type="button" class="btn text-light border me-2" data-bs-toggle="modal" data-bs-target="#create-post" >
+            <div class="d-flex align-items-center" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Create Post" data-bs-custom-class="custom-tooltip" >
+              <i class="fa-solid fa-pencil"></i>
+              <p class="create-post-text text-nowrap ms-2">Create Post</p>
+            </div>
+          </button>
+            
+          <div id="messenger-dropdown" class="dropdown position-relative"> 
+            <a href="#" class="icon text-light" data-bs-toggle="dropdown"><i class="fa-solid fa-message p-2 rounded-pill" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Messages" data-bs-custom-class="custom-tooltip"></i></a>
+            <ul class="dropdown-menu position-absolute" id="messages-dropdown">
+              <h3 class="text-white text-center mb-5">Messages</h3>
+              <img id="messages-img" class="mx-auto position-relative" src="forumPictures/ideaHive-removebg-preview.png" alt="iHive Logo">
+              <p class="text-white text-center">Welcome to iHive</p>
+              <p class="text-white text-center">Start a direct or group chat with other hivers</p>
+              <button id="start-new-button" type="button" class="btn btn-warning mx-auto my-3 position-relative" >Start a new chat</button>
+            </ul>
+          </div>
+
+          <!-- ? NOTIFICATIONS -->
+          <div id="notifications-dropdown" class="dropdown position-relative"> 
+            <a href="#" class="icon text-light" data-bs-toggle="dropdown"><i class="fa-solid fa-bell p-2 rounded-pill ms-1" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Notifications" data-bs-custom-class="custom-tooltip"></i></a>
+            <ul class="dropdown-menu position-absolute" id="notif-dropdown">
+              <h3 class="text-white text-center mb-5">Notifications</h3>
+              <div id="notifs" class="position-relative" style="top: -30px;">
+                <div class="top-post-notif d-flex justify-content-between">
+                  <div class="top-post-left d-flex ms-1">
+                    <div class="post-left-img">
+                      <a href="#"><img class="rounded-pill me-4 pfp mt-3" src="forumPictures/mara-pfp.jpg" alt="profile picture" style="width: 32px;"></a>
+                    </div>
+                    <div class="post-left-text mt-3">
+                      <p class="text-white small"><span class="fw-bold">kasheigh </span>shared <span class="fw-bold">kluwe</span>'s post</p>
+                      <p class="text-white small">2 upvotes  • 1 comment</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="top-post-notif d-flex justify-content-between">
+                  <div class="top-post-left d-flex ms-1">
+                    <div class="post-left-img">
+                      <a href="#"><img class="rounded-pill me-4 pfp mt-3" src="forumPictures/jaz-pfp.jpg" alt="profile picture" style="width: 32px;"></a>
+                    </div>
+                    <div class="post-left-text mt-3">
+                      <p class="text-white small"><span class="fw-bold">Jahziel Padilla </span>shared <span class="fw-bold">kluwe</span>'s post</p>
+                      <p class="text-white small">6 upvotes  • 3 comments</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="top-post-notif d-flex justify-content-between">
+                  <div class="top-post-left d-flex ms-1">
+                    <div class="post-left-img">
+                      <a href="#"><img class="rounded-pill me-4 pfp mt-3" src="forumPictures/chloe-pfp.jpg" alt="profile picture" style="width: 32px;"></a>
+                    </div>
+                    <div class="post-left-text mt-3">
+                      <p class="text-white small"><span class="fw-bold">kluwe </span>shared <span class="fw-bold">Michael Jordan</span>'s post</p>
+                      <p class="text-white small">3 upvotes  • 2 comments</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </ul>
+          </div>
+          <!-- ? END OF NOTIFICATIONS -->
+
+          <!-- ? PROFILE PIC DROPDOWN -->
+          <div id="pfp-dropdown" class="dropdown position-relative"> 
+            <a href="#" data-bs-toggle="dropdown"><img class="rounded-pill ms-3 mt-1" src="forumPictures/profile-picture.jpg" data-bs-toggle="tooltip" data-bs-placement="bottom" title="See profile menu" data-bs-custom-class="custom-tooltip"></a>
+            <ul class="dropdown-menu position-absolute " id="profile-dropdown">
+              <li>
+                <a class="dropdown-item text-white d-flex my-2 py-2 " href="#">
+                  <div class="ps-2"><img class="rounded-pill align-self-start" src="forumPictures/profile-picture.jpg" alt="profile pic" style="width: 34px;"></div>
+                  <div class="d-flex flex-column small" style="margin-top: -4px;">
+                    <p class="large fw-semibold">View Profile</p>
+                    <p class="mt-neg text-secondary medium" style="margin-top: -4px;">Soyvasoy</p>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-item text-white d-flex my-2 py-2 align-items-center" href="#">
+                  <i class="fa-solid fa-question xxl-icons ms-2"></i>
+                  <p class="large fw-semibold" style="margin-left: 10px;">Help & Support</p>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-item text-white d-flex my-2 py-2 align-items-center" href="#">
+                  <i class="fa-solid fa-gear xxl-icons ms-2"></i>
+                  <p class="large fw-semibold" style="margin-left: 10px;">Settings</p>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-item text-white d-flex my-2 py-2 align-items-center" href="forumLogin.html">
+                  <i class="fa-solid fa-right-from-bracket xxl-icons ms-2"></i>
+                  <p class="large fw-semibold" style="margin-left: 10px;">Log out</p>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+      </div>
+    </header>
+
+    <!-- START OF MODAL CREATE POST -->
+    <div class="modal fade" id="create-post">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content text-bg-dark">
+
+          <div class="modal-header">
+            <h4 class="modal-title">Create Post</h4>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+          </div>
+
+          <div class="modal-body">
+
+            <div class="create-post-container d-flex mb-4">
+              <div class="create-post-top">
+                <img class="prof-pic rounded-pill" src="forumPictures/profile-picture.jpg" alt="profile pic">
+              </div>
+              <div class="create-post-bottom flex-column ms-2">
+                <p class="fw-bold small mb-1">_lnrdclc</p>
+                <div class="dropdown text-light">
+                  <button type="button" class="btn btn-secondary dropdown-toggle small d-flex align-items-center " data-bs-toggle="dropdown"  style="height: 24px;">
+                    Public
+                  </button>
+                  <ul class="dropdown-menu small rounded-pill" style="border-radius: 5px;">
+                    <p class="choose-groups-top text-light bg-secondary ps-2">Choose groups</p>
+                  
+                    <li>
+                      <a class="dropdown-item text-bg-secondary" href="#">
+                        <img class="prof-pic-modal rounded-pill" src="forumPictures/rStuds.png" alt="profile pic">
+                        <span class="pt-2">studentsPh</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a class="dropdown-item text-bg-secondary" href="#">
+                        <img class="prof-pic-modal rounded-pill" src="forumPictures/rPinoygrammer.png" alt="profile pic">
+                        <span class="pt-2">pinoyProgrammer</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a class="dropdown-item choose-groups-bottom text-bg-secondary" href="#">
+                        <img class="prof-pic-modal rounded-pill" src="forumPictures/fashionPh.png" alt="profile pic">
+                        <span class="pt-2">fashionph</span>
+                      </a>
+                    </li>
+                  </ul>
+
+                </div>
+              </div>
+            </div>
+
+            <form action="forum.html" method="get">
+              <textarea class="form-control bg-dark border-0 text-white ps-1" rows="5" name="post-modal" id="post-modal" placeholder="Say something..."></textarea>
+              <p class="small position-relative optional">Optional:</p>
+              <div class="d-grid mt-2">
+                <input type="file" class="rounded insert-file text-bg-dark mt-2 form-control-sm border-0">
+                <button class="btn mt-3 btn-warning">Post</button>
+              </div>
+            </form>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <!-- END OF MODAL CREATE POST -->
+
+    <!-- START OF OFFCANVAS -->
+    <div id="offcanvas" class="offcanvas-xl offcanvas-start text-bg-dark">
+      <div class="offcanvas-body" id="canvas-body">
+        <div class="offcanvas-body-top d-flex align-items-center d-xl-none">
+          <button id="offcanvas-menu-button" type="button" class="btn text-light" data-bs-dismiss="offcanvas" data-bs-target="#offcanvas">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+          
+          <a href="forum.html" class="d-flex">
+            <img id="iHive-logo-offcanvas" class="navbar-brand me-2" src="forumPictures/ideaHive-removebg-preview.png" alt="iHive Logo">
+            <span id="iHive-text" class="navbar-brand">iHive</span>
+          </a>
+        </div>
+        <div class="offcanvas-body-bottom d-xl-none">
+          <div class="my-3">
+            <ul class="list-unstyled text-white">
+              <li>
+                <a href="#">
+                  <div class="aside-items active"><i class="fa-solid fa-house"></i><span class="home">Home</span></div>
+                </a>
+              </li>
+              <li>
+                <a href="forumTrending.html">
+                  <div class="aside-items"><i class="fa-solid fa-fire"></i><span class="trending">Trending</span></div>
+                </a>
+              </li>
+              <li>
+                <a href="forumLive.html">
+                  <div class="aside-items"><i class="fa-solid fa-video"></i><span class="live-forum">Live Forum</span></div>
+                </a>
+              </li>
+    
+              <div class="divider mt-3"></div>
+    
+              <li class="mt-3">
+                <a href="#">
+                  <div class="aside-items justify-content-between dropdown-toggle" data-bs-toggle="collapse" data-bs-target="#following">
+                    <span class="aside-p">FOLLOWING</span>
+                    <div class="aside-p"></div>
+                  </div>
+                </a>           
+              </li>
+    
+              <div id="following" class="collapse show">
+                <li>
+                  <a href="#">
+                    <div class="aside-items">
+                      <img class="prof-pic-modal rounded-pill" src="forumPictures/chloe-pfp.jpg" alt="profile pic">
+                      <span>kluwe</span>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a href="#">
+                    <div class="aside-items">
+                      <img class="prof-pic-modal rounded-pill" src="forumPictures/mara-pfp.jpg" alt="profile pic">
+                      <span>kasheigh</span>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a href="#">
+                    <div class="aside-items">
+                      <img class="prof-pic-modal rounded-pill" src="forumPictures/jaz-pfp.jpg" alt="profile pic">
+                      <span>Jahziel Padilla</span>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a href="#">
+                    <div class="aside-items">
+                      <img class="prof-pic-modal rounded-pill" src="forumPictures/michael-pfp.jpg" alt="profile pic">
+                      <span>Michael Jordan</span>
+                    </div>
+                  </a>
+                </li>
+              </div>
+    
+              <div class="divider mt-3"></div>
+    
+              <li class="mt-3">
+                <a href="#">
+                  <div class="aside-items d-flex justify-content-between align-items-center dropdown-toggle" data-bs-toggle="collapse" data-bs-target="#join-groups">
+                    <span class="aside-p">JOIN HIVES</span>
+                    <div class="aside-p"></div>
+                  </div>
+                </a>       
+              </li>
+              <div id="join-groups" class="collapse show">
+                <li>
+                  <a href="#" data-bs-toggle="modal" data-bs-target="#create-hive">
+                    <div class="aside-items">
+                      <i class="fa-solid fa-plus"></i>
+                      <p>Create Hive</p>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a href="#">
+                    <div class="aside-items">
+                      <img class="prof-pic-modal rounded-pill" src="forumPictures/rStuds.png" alt="profile pic">
+                      <span>studentsPh</span>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a href="#">
+                    <div class="aside-items">
+                      <img class="prof-pic-modal rounded-pill" src="forumPictures/rPinoygrammer.png" alt="profile pic">
+                      <span>pinoyProgrammer</span>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a href="#">
+                    <div class="aside-items">
+                      <img class="prof-pic-modal rounded-pill" src="forumPictures/fashionPh.png" alt="profile pic">
+                      <span>fashionph</span>
+                    </div>
+                  </a>
+                </li>
+          
+              </div>
+    
+              <div class="divider mt-3"></div>
+    
+            </ul>
+            <div class="copyright mx-4">
+    
+              <div class="copyright-links mb-3">
+                <a href="#">About</a>
+                <span>•</span>
+                <a href="#">Help</a>
+                <span>•</span>
+                <a href="#">Jobs</a>
+                <span>•</span>
+                <div class="mt-neg">
+                  <a href="#">Privacy</a>
+                  <span>•</span>
+                  <a href="#">Terms</a>
+                  <span>•</span>
+                </div>
+                <div class="mt-neg">
+                  <a href="#">Locations</a>
+                  <span>•</span>
+                  <a href="#">Language</a>
+                </div>
+              </div>
+              
+              <a href="#">iHive, Inc. © 2024. All <div class="mt-neg">rights reserved.</div></a>
+            </div>
+          </div>
+        </div>  
+      </div>
+    </div>
+    <!-- END OF OFFCANVAS -->
+
+    <!-- START OF SIDEBAR -->
+    
+    <aside class="text-bg-info h-100 bg-dark border-end">
+      <div class="my-3">
+        <ul class="list-unstyled text-white">
+          <li>
+            <a href="forum.html">
+              <div class="aside-items active"><i class="fa-solid fa-house"></i><span class="home">Home</span></div>
+            </a>
+          </li>
+          <li>
+            <a href="forumTrending.html">
+              <div class="aside-items"><i class="fa-solid fa-fire"></i><span class="trending">Trending</span></div>
+            </a>
+          </li>
+          <li>
+            <a href="forumLive.html">
+              <div class="aside-items"><i class="fa-solid fa-video"></i><span class="live-forum">Live Forum</span></div>
+            </a>
+          </li>
+
+          <div class="divider mt-3"></div>
+
+          <li class="mt-3">
+            <a href="#">
+              <div class="aside-items justify-content-between dropdown-toggle" data-bs-toggle="collapse" data-bs-target="#following">
+                <span class="aside-p">FOLLOWING</span>
+                <div class="aside-p"></div>
+              </div>
+            </a>           
+          </li>
+
+          <div id="following" class="collapse show">
+            <li>
+              <a href="#">
+                <div class="aside-items">
+                  <img class="prof-pic-modal rounded-pill" src="forumPictures/chloe-pfp.jpg" alt="profile pic">
+                  <span>kluwe</span>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <div class="aside-items">
+                  <img class="prof-pic-modal rounded-pill" src="forumPictures/mara-pfp.jpg" alt="profile pic">
+                  <span>kasheigh</span>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <div class="aside-items">
+                  <img class="prof-pic-modal rounded-pill" src="forumPictures/jaz-pfp.jpg" alt="profile pic">
+                  <span>Jahziel Padilla</span>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <div class="aside-items">
+                  <img class="prof-pic-modal rounded-pill" src="forumPictures/michael-pfp.jpg" alt="profile pic">
+                  <span>Michael Jordan</span>
+                </div>
+              </a>
+            </li>
+          </div>
+
+          <div class="divider mt-3"></div>
+
+          <li class="mt-3">
+            <a href="#">
+              <div class="aside-items d-flex justify-content-between align-items-center dropdown-toggle" data-bs-toggle="collapse" data-bs-target="#join-groups">
+                <span class="aside-p">JOIN HIVES</span>
+                <div class="aside-p"></div>
+              </div>
+            </a>       
+          </li>
+          <div id="join-groups" class="collapse show">
+            <li>
+              <a href="#" data-bs-toggle="modal" data-bs-target="#create-hive">
+                <div class="aside-items">
+                  <i class="fa-solid fa-plus"></i>
+                  <p>Create Hive</p>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <div class="aside-items">
+                  <img class="prof-pic-modal rounded-pill" src="forumPictures/rStuds.png" alt="profile pic">
+                  <span>studentsPh</span>
+                </div>
+              </a>  
+            </li>
+            <li>
+              <a href="#">
+                <div class="aside-items">
+                  <img class="prof-pic-modal rounded-pill" src="forumPictures/rPinoygrammer.png" alt="profile pic">
+                  <span>pinoyProgrammer</span>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <div class="aside-items">
+                  <img class="prof-pic-modal rounded-pill" src="forumPictures/fashionPh.png" alt="profile pic">
+                  <span>fashionph</span>
+                </div>
+              </a>
+            </li>
+      
+          </div>
+
+          <div class="divider mt-3"></div>
+
+        </ul>
+        <div class="copyright mx-4">
+
+          <div class="copyright-links mb-3">
+            <a href="#">About</a>
+            <span>•</span>
+            <a href="#">Help</a>
+            <span>•</span>
+            <a href="#">Jobs</a>
+            <span>•</span>
+            <a href="#">Privacy</a>
+            <span>•</span>
+            <div class="mt-neg">
+              <a href="#">Terms</a>
+              <span>•</span>
+              <a href="#">Locations</a>
+              <span>•</span>
+              <a href="#">Language</a>
+            </div>
+          </div>
+          
+          <a href="#">iHive, Inc. © 2024. All rights <div class="mt-negative">reserved.</div></a>
+        </div>
+      </div>
+
+    </aside>
+    <!-- END OF SIDEBAR -->
+
+    <!--  *START OF MODAL CREATE HIVE -->
+    <div class="modal fade" id="create-hive">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content text-bg-dark">
+
+          <div class="modal-header">
+            <h4 class="modal-title">Create Hive</h4><br>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+          </div>
+
+          <div class="modal-body">
+            <p> A name and description help people grasp the essence of your hive.</p>
+            <form action="forum.html" method="get" class="mt-2">
+              <input type="text" class="border-0 text-bg-dark ps-2 form-control" placeholder="Hive name" required>
+              <textarea class="form-control text-bg-dark border-0 mt-3"  name="hive-description" id="hive-description" placeholder="Tell us about your hive" rows="5"></textarea >
+              <div class="d-grid"><button type="button" class="btn form-control text-bg-warning mt-4">Create hive</button></div>
+            </form>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <!-- END OF MODAL CREATE HIVE -->
+
+    <!--  *START OF MODAL SHARE POST -->
+    <div class="modal fade" id="share-post">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content text-bg-dark">
+
+          <div class="modal-header">
+            <h4 class="modal-title">Share Post</h4>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+          </div>
+
+          <div class="modal-body">
+
+            <div id="share-post" class="share-post-container d-flex mb-2">
+              <div class="create-post-top">
+                <img class="prof-pic rounded-pill" src="forumPictures/profile-picture.jpg" alt="profile pic">
+              </div>
+              <div class="create-post-bottom flex-column ms-2">
+                <p class="fw-bold small mb-1">_lnrdclc</p>
+                <div class="dropdown text-light">
+                  <button type="button" class="btn btn-secondary dropdown-toggle small d-flex align-items-center " data-bs-toggle="dropdown"  style="height: 24px;">
+                    Public
+                  </button>
+                  <ul class="dropdown-menu small rounded-pill" style="border-radius: 5px;">
+                    <p class="choose-groups-top text-light bg-secondary ps-2">Choose groups</p>
+                  
+                    <li>
+                      <a class="dropdown-item text-bg-secondary" href="#">
+                        <img class="prof-pic-modal rounded-pill" src="forumPictures/rStuds.png" alt="profile pic">
+                        <span class="pt-2">studentsPh</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a class="dropdown-item text-bg-secondary" href="#">
+                        <img class="prof-pic-modal rounded-pill" src="forumPictures/rPinoygrammer.png" alt="profile pic">
+                        <span class="pt-2">pinoyProgrammer</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a class="dropdown-item choose-groups-bottom text-bg-secondary" href="#">
+                        <img class="prof-pic-modal rounded-pill" src="forumPictures/fashionPh.png" alt="profile pic">
+                        <span class="pt-2">fashionph</span>
+                      </a>
+                    </li>
+                  </ul>
+
+                </div>
+              </div>
+            </div>
+
+            <form action="forum.html" method="get">
+              <input type="text" class="border-0 text-bg-dark ps-2 form-control" placeholder="Say something about this...">
+              <div class="top-post d-flex justify-content-between">
+                <div class="top-post-left d-flex">
+                  <div class="post-left-img">
+                    <a href="#"><img class="rounded-pill me-2 pfp mt-3" src="forumPictures/chloe-pfp.jpg" alt="profile picture" style="width: 24px;"></a>
+                  </div>
+                  <div class="post-left-text mt-3">
+                    <div class="post-left-top small">
+                      <a href="#" class="fw-bold">kluwe</a>
+                      <span>•</span>
+                      <a class="date-posted underline">2 days ago</a>
+                    </div>
+                  </div>
+                </div>
+                
+              </div>
+              <h4 class="mt-1 post-header lh-1 fw-bold post-title">
+                <a href="#" class="underline"> Is it true that good programmers do not use "else"?</a>
+              </h4>
+              <div class="mt-1 post-info small">No. But I recently worked with a rather embarrassingly poor programmer who thought he was brilliant, who espoused "never use else" as one of his fundamental rules, and his apprentice, granted principal engineer status for seniority alone, who had taken this.. <a href="#" class="text-primary">(more)</a> 
+              </div>
+              <div class="mt-2 d-flex justify-content-end">
+                <button class="btn mt-2 btn-warning">Share</button>
+              </div>
+            </form>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <!-- END OF MODAL SHARE POST -->
+
+    <!-- START OF MAIN  -->
+    <main id="main" class="container-xxl bg-dark text-white d-flex mx-auto">  
+
+      <!-- START OF SECTION POST -->
+      <section id="post">
+
+        <!-- * START OF FIRST POST -->
+        <div id="first-post" class="first-post row ms-2 py-2 ">
+          <div class="col rounded" >
+            <div class="top-post d-flex justify-content-between">
+              <div class="top-post-left d-flex">
+                <div class="post-left-img">
+                  <a href="#"><img class="rounded-pill me-2 pfp mt-3" src="forumPictures/chloe-pfp.jpg" alt="profile picture"></a>
+                </div>
+                <div class="post-left-text mt-3">
+                  <div class="post-left-top small">
+                    <a href="#" class="fw-bold">kluwe</a>
+                    <span>•</span>
+                    <a href="#" class="text-primary underline">Following</a>
+                  </div>
+                  <div class="post-left-buttom d-flex small">
+                    <a class="d-flex person-posted">BSIT Student</>
+                    <span class="mx-1">•</span>
+                    <p class="date-posted underline">1 day ago</p>
+                  </div>
+                </div>
+              </div>
+              <div class="top-post-right mt-2">
+                <button id="fp-close-button" type="button" class="btn-close btn-close-white"></button>
+              </div>
+              
+            </div>
+            <h4 class="mt-1 post-header lh-1 fw-bold post-title">
+              <a href="#" class="underline"> Is it true that good programmers do not use "else"?</a>
+            </h4>
+            <div class="mt-1 post-info small">No. But I recently worked with a rather embarrassingly poor programmer who thought he was brilliant, who espoused "never use else" as one of his fundamental rules, and his apprentice, granted principal engineer status for seniority alone, who had taken this rule as<span class="hide-post-one">...</span> <a href="#" id="more-one" class="hide-post-one text-primary" data-bs-toggle="collapse" data-bs-target="#read-more">(more)</a> 
+              <span class="collapse" id="read-more">
+                religion, and wrote all of her functions inside of a [code=c]for(;;) {}[/code] loop, using break statements for flow control.
+                <br><br>
+                Never using else isn't good programming. At best, it is a habit that makes you think twice about foolish implementation decisions. At worst, it is magical thinking, with all of the value of throwing salt over your shoulder.
+              </span>  
+            </div> 
+              
+            <div class="viewers-info d-flex my-2 small">
+              <p>1k views</p>
+              <span class="mx-1">•</span>
+              <p><a href="#" class="viewers-info underline">View 104 upvotes</a></p>
+            </div>
+
+            <div class="icons-buttom d-flex mb-2">
+              <div class="btn-group rounded-pill post-button">
+                <button type="button" class="btn"><img src="forumPictures/blue-arrow-up.svg" alt="up arrow">
+                <span class="small"> <span class="fw-bold mx-1">104</span><span class="post-upvotes">Upvotes</span></span>
+                </button>
+                <button type="button" class="btn" style="margin-left: -10px;"> <img src="forumPictures/down-arrow-download-svgrepo-com (1).svg" alt="arrow down"></button>
+              </div>
+              <div class="post-button rounded-pill ms-2">
+                <button type="button " class="btn text-white" data-bs-toggle="collapse" data-bs-target="#first-comment">
+                  <i class="fa-solid fa-comment me-1"></i>
+                  <p class="d-inline-block">3</p>
+                </button>
+              </div>
+              <div class="post-button rounded-pill ms-2">
+                <button type="button" class="btn text-white" data-bs-toggle="modal" data-bs-target="#share-post">
+                  <i class="fa-solid fa-share me-1"></i>
+                  <p class="d-inline-block">Share</p>
+                </button>
+              </div>
+            
+            </div>
+
+            <div id="first-comment" class="collapse comment-section show">
+
+              <div class="add-comment mt-3 d-flex align-items-center p-2">
+                <a href="#"><img class="rounded-pill pfp" src="forumPictures/profile-picture.jpg" alt="profile-pic"></a>
+                <input type="text" class="form-control rounded-pill d-grid mx-3 ps-2 border-0  input-add-comment" placeholder="Add a comment...">
+                <button type="button" class="btn btn-warning rounded-pill fw-bold text-nowrap small text-dark">Add comment</button>
+              </div>
+
+              <div class="first-comment p-2 d-flex flex-grow-1">
+                <div>
+                  <a href="#"><img class="rounded-pill pfp me-2" src="forumPictures/jaz-pfp.jpg" alt="profile-pic"></a>
+                </div>
+                <div class="d-flex small flex-column flex-grow-1">
+                  <div class="d-flex">
+                    <a href="#" class="fw-bold">Jahziel Padilla</a>
+                    <span class="mx-1">•</span>
+                    <a href="#" class="underline">1 day ago</a>
+                    <span class="mx-1">•</span>
+                    <a href="#" class="text-primary underline">Following</a>
+                  </div>
+                  <div class="medium">
+                    <p>NO; Not True. This misleading question can cause more damage to young inquisitive minds than teach good. If a language supports something it does it for purpose. Most programming languages support If-then-else.</p>
+                  </div>
+                  <div class="icons-bottom mb-1 mt-2">
+                    <div class="d-flex align-items-center justify-content-between">
+                      <div class="d-flex align-items-center">
+                        <div class="btn-group rounded-pill post-button">
+                          <button type="button" class="btn"><img src="forumPictures/blue-arrow-up.svg" alt="up arrow">
+                          <span class="small"> <span class="fw-bold mx-1">6</span><span class="post-upvotes">Upvotes</span></span>
+                          </button>
+                          <button type="button" class="btn" style="margin-left: -10px;"> <img src="forumPictures/down-arrow-download-svgrepo-com (1).svg" alt="arrow down"></button>
+                        </div>
+                        <p class="fw-bold ms-3">
+                          <a class="text-white text-decoration-none" href="#">Reply</a>
+                        </p>
+                      </div>
+                      <div class="dropup">
+                        <a href="#" class="text-white large" data-bs-toggle="dropdown"> 
+                          <i class="fa-solid fa-ellipsis"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                          <li><a href="#" class="dropdown-item text-bg-dark">Report</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>  
+                  <div class="first-comment-response">
+                    <div class="p-2 d-flex flex-grow-1">
+                      <div>
+                        <a href="#"><img class="rounded-pill pfp me-2" src="forumPictures/michael-pfp.jpg" alt="profile-pic" style="width: 24px;"></a>
+                      </div>
+                      <div class="d-flex small flex-column flex-grow-1">
+                        <div class="d-flex">
+                          <a href="#" class="fw-bold">Michael Jordan</a>
+                          <span class="mx-1">•</span>
+                          <a href="#" class="underline">1 day ago</a>
+                          <span class="mx-1">•</span>
+                          <a href="#" class="text-primary underline">Following</a>
+                        </div>
+                        <div class="medium">
+                          <p>Absolutely, many programming languages include essential constructs like if-then-else to enable conditional logic, which is fundamental for creating dynamic and responsive programs.</p>
+                        </div>
+                        <div class="icons-bottom mb-1 mt-2">
+                          <div class="d-flex align-items-center justify-content-between">
+                            <div class="d-flex align-items-center">
+                              <div class="btn-group rounded-pill post-button">
+                                <button type="button" class="btn"><img src="forumPictures/blue-arrow-up.svg" alt="up arrow">
+                                </button>
+                                <button type="button" class="btn" style="margin-left: -10px;"> <img src="forumPictures/down-arrow-download-svgrepo-com (1).svg" alt="arrow down"></button>
+                              </div>
+                              <p class="fw-bold ms-3">
+                                <a class="text-white text-decoration-none" href="#">Reply</a>
+                              </p>
+                            </div>
+                            <div class="dropup">
+                              <a href="#" class="text-white large" data-bs-toggle="dropdown"> 
+                                <i class="fa-solid fa-ellipsis"></i>
+                              </a>
+                              <ul class="dropdown-menu">
+                                <li><a href="#" class="dropdown-item text-bg-dark">Report</a></li>
+                              </ul>
+                            </div>
+                          </div>
+                        </div>  
+                      </div>  
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="second-comment p-2 d-flex mb-3">
+                <div>
+                  <a href="#"><img class="rounded-pill pfp me-2" src="forumPictures/bert-pfp.jpg" alt="profile-pic"></a>
+                </div>
+                <div class="d-flex small flex-column flex-grow-1">
+                  <div class="d-flex">
+                    <a href="#" class="fw-bold">Robert Montelfalco</a>
+                    <span class="mx-1">•</span>
+                    <a href="#" class="underline">1 day ago</a>
+                    <span class="mx-1">•</span>
+                    <a href="#" class="text-primary underline">Follow</a>
+                  </div>
+                  <div class="medium">
+                    <p>where does this idea come from??? was about to ask this as well. sounds so absurd to not use everything a complete language has to offer. maybe ASM, that has no else, only JMP and shortcircuit statements</p>
+                  </div>
+                  <div class="icons-bottom mb-1 mt-2">
+                    <div class="d-flex align-items-center justify-content-between">
+                      <div class="d-flex align-items-center">
+                        <div class="btn-group rounded-pill post-button">
+                          <button type="button" class="btn"><img src="forumPictures/blue-arrow-up.svg" alt="up arrow">
+                          <span class="small"> <span class="fw-bold mx-1">7</span><span class="post-upvotes">Upvotes</span></span>
+                          </button>
+                          <button type="button" class="btn" style="margin-left: -10px;"> <img src="forumPictures/down-arrow-download-svgrepo-com (1).svg" alt="arrow down"></button>
+                        </div>
+                        <p class="fw-bold ms-3">
+                          <a class="text-white text-decoration-none" href="#">Reply</a>
+                        </p>
+                      </div>
+                      <div class="dropup">
+                        <a href="#" class="text-white large" data-bs-toggle="dropdown"> 
+                          <i class="fa-solid fa-ellipsis"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                          <li><a href="#" class="dropdown-item text-bg-dark">Report</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>  
+                </div>
+            
+              </div>
+            </div>    
+          </div> 
+        </div>         
+
+        <!-- *SECOND POST -->
+        <div id="second-post" class="first-post row ms-2 py-2 mt-1">
+          <div class="col rounded">
+            <div class="top-post d-flex justify-content-between">
+              <div class="top-post-left d-flex">
+                <div class="post-left-img">
+                  <a href="#"><img class="rounded-pill me-2 pfp mt-3" src="forumPictures/mara-pfp.jpg" alt="profile picture"></a>
+                </div>
+                <div class="post-left-text mt-3">
+                  <div class="post-left-top small">
+                    <a href="#" class="fw-bold">kasheigh</a>
+                    <span>•</span>
+                    <a href="#" class="text-primary underline">Following</a>
+                  </div>
+                  <div class="post-left-buttom d-flex small">
+                    <a class="d-flex person-posted">Lives in Cork, Ireland</>
+                    <span class="mx-1">•</span>
+                    <p class="date-posted underline">2 days ago</p>
+                  </div>
+                </div>
+              </div>
+              <div class="top-post-right mt-2">
+                <button id="sp-close-button" type="button" class="btn-close btn-close-white"></button>
+              </div>
+              
+            </div>
+            <h4 class="mt-1 post-header lh-1 fw-bold post-title">
+              <a id="kasheigh-post" href="#" class="underline"> Could C++ potentially surpass Java in usage due to its speed and capabilities</a>
+            </h4>
+            <p>This is current popularity</p>
+            <img class="w-100 my-1" src="forumPictures/cplusplus_post.png" alt="C++ analytics">
+            <div class="mt-1 post-info small">NSo, no way C++ will come even close to Java. Surprisingly C# is very low, I expected it is higher.
+              <br><br>
+              Anyway, Java and Python are very simple to use languages, perfectly suited for all kind of developers. Java is regularly taught on colleges what gives her additional popularity.
+              <span class="hide-post-two">...</span> <a href="#" id="more-two" class="hide-post-two text-primary" data-bs-toggle="collapse" data-bs-target="#read-more-two">(more)</a> 
+              <span class="collapse" id="read-more-two">
+                <br><br>
+                C/C++ are quite complex languages, especially C++, which are kings in embedded, bare-metal, world. As complicate languages they are not suited for everyone.
+                <br><br>
+                And this is reason why Python is almost twice as popular as Java - simplicity.
+                <br><br>
+                On other side, Java and Python are platform independent languages
+                what has advantages today when we have ARM and x86 world. <br>
+                But this has drawback on resource usage and performance. As PCs today are very powerful, this does not matter much.
+              </span>  
+            </div> 
+              
+            <div class="viewers-info d-flex my-2 small">
+              <p>1.2k views</p>
+              <span class="mx-1">•</span>
+              <p><a href="#" class="viewers-info underline">View 24 upvotes</a></p>
+              <span class="mx-1">•</span>
+              <p><a href="#" class="viewers-info underline">View 2 shares</a></p>
+            </div>
+
+            <div class="icons-bottom d-flex mb-2">
+              <div class="btn-group rounded-pill post-button">
+                <button type="button" class="btn"><img src="forumPictures/blue-arrow-up.svg" alt="up arrow">
+                <span class="small"> <span class="fw-bold mx-1">24</span><span class="post-upvotes">Upvotes</span></span>
+                </button>
+                <button type="button" class="btn" style="margin-left: -10px;"> <img src="forumPictures/down-arrow-download-svgrepo-com (1).svg" alt="arrow down"></button>
+              </div>
+              <div class="post-button rounded-pill ms-2">
+                <button type="button " class="btn text-white" data-bs-toggle="collapse" data-bs-target="#second-comment">
+                  <i class="fa-solid fa-comment me-1"></i>
+                  <p class="d-inline-block">3</p>
+                </button>
+              </div>
+              <div class="post-button rounded-pill ms-2">
+                <button type="button " class="btn text-white">
+                  <i class="fa-solid fa-share me-1"></i>
+                  <p class="d-inline-block">Share</p>
+                </button>
+              </div>
+            
+            </div>
+            <div id="second-comment" class="collapse comment-section">
+
+              <div class="add-comment mt-3 d-flex align-items-center p-2">
+                <a href="#"><img class="rounded-pill pfp" src="forumPictures/profile-picture.jpg" alt="profile-pic"></a>
+                <input type="text" class="form-control rounded-pill d-grid mx-3 ps-2 border-0  input-add-comment" placeholder="Add a comment...">
+                <button type="button" class="btn btn-warning  text-dark rounded-pill fw-bold text-nowrap small">Add comment</button>
+              </div>
+
+              <div class="first-comment p-2 d-flex">
+                <div>
+                  <a href="#"><img class="rounded-pill pfp me-2" src="forumPictures/jaz-pfp.jpg" alt="profile-pic"></a>
+                </div>
+                <div class="d-flex small flex-column flex-grow-1">
+                  <div class="d-flex">
+                    <a href="#" class="fw-bold">Jahziel Padilla</a>
+                    <span class="mx-1">•</span>
+                    <a href="#" class="underline">1 day ago</a>
+                    <span class="mx-1">•</span>
+                    <a href="#" class="text-primary underline">Following</a>
+                  </div>
+                  <div class="medium">
+                    <p>Are these popularity rankings even accurate?</p>
+                  </div>
+                  <div class="icons-bottom mb-1 mt-2">
+                    <div class="d-flex align-items-center justify-content-between">
+                      <div class="d-flex align-items-center">
+                        <div class="btn-group rounded-pill post-button">
+                          <button type="button" class="btn"><img src="forumPictures/blue-arrow-up.svg" alt="up arrow">
+                          <span class="small"> <span class="fw-bold mx-1">4</span><span class="post-upvotes">Upvotes</span></span>
+                          </button>
+                          <button type="button" class="btn" style="margin-left: -10px;"> <img src="forumPictures/down-arrow-download-svgrepo-com (1).svg" alt="arrow down"></button>
+                        </div>
+                        <p class="fw-bold ms-3">
+                          <a class="text-white text-decoration-none" href="#">Reply</a>
+                        </p>
+                      </div>
+                      <div class="dropup">
+                        <a href="#" class="text-white large" data-bs-toggle="dropdown"> 
+                          <i class="fa-solid fa-ellipsis"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                          <li><a href="#" class="dropdown-item text-bg-dark">Report</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>  
+                </div>
+              </div>
+
+              <div class="second-comment p-2 d-flex">
+                <div>
+                  <a href="#"><img class="rounded-pill pfp me-2" src="forumPictures/bert-pfp.jpg" alt="profile-pic"></a>
+                </div>
+                <div class="d-flex small flex-column flex-grow-1">
+                  <div class="d-flex">
+                    <a href="#" class="fw-bold">Robert Montelfalco</a>
+                    <span class="mx-1">•</span>
+                    <a href="#" class="underline">1 day ago</a>
+                    <span class="mx-1">•</span>
+                    <a href="#" class="text-primary underline">Follow</a>
+                  </div>
+                  <div class="medium">
+                    <p>i would separate C and C++, they are 2 different languages.</p>
+                  </div>
+                  <div class="icons-bottom mb-1 mt-2">
+                    <div class="d-flex align-items-center justify-content-between">
+                      <div class="d-flex align-items-center">
+                        <div class="btn-group rounded-pill post-button">
+                          <button type="button" class="btn"><img src="forumPictures/blue-arrow-up.svg" alt="up arrow">
+                          <span class="small"> <span class="fw-bold mx-1">5</span>Upvotes</span>
+                          </button>
+                          <button type="button" class="btn" style="margin-left: -10px;"> <img src="forumPictures/down-arrow-download-svgrepo-com (1).svg" alt="arrow down"></button>
+                        </div>
+                        <p class="fw-bold ms-3">
+                          <a class="text-white text-decoration-none" href="#">Reply</a>
+                        </p>
+                      </div>
+                      <div class="dropup">
+                        <a href="#" class="text-white large" data-bs-toggle="dropdown"> 
+                          <i class="fa-solid fa-ellipsis"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                          <li><a href="#" class="dropdown-item text-bg-dark">Report</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>  
+                </div>
+              </div>
+
+              <div class="third-comment p-2 d-flex mb-3">
+                <div>
+                  <a href="#"><img class="rounded-pill pfp me-2" src="forumPictures/profile-picture.jpg" alt="profile-pic"></a>
+                </div>
+                <div class="d-flex small flex-column flex-grow-1">
+                  <div class="d-flex">
+                    <a href="#" class="fw-bold">_lnrdclc</a>
+                    <span class="mx-1">•</span>
+                    <a href="#" class="underline">2 days ago</a>
+                  </div>
+                  <div class="medium">
+                    <p>I guess, python's worth to learn</p>
+                  </div>
+                  <div class="icons-bottom mb-1 mt-2">
+                    <div class="d-flex align-items-center justify-content-between">
+                      <div class="d-flex align-items-center">
+                        <div class="btn-group rounded-pill post-button">
+                          <button type="button" class="btn"><img src="forumPictures/blue-arrow-up.svg" alt="up arrow">
+                          <span class="small"> <span class="fw-bold mx-1">18</span><span class="post-upvotes">Upvotes</span></span>
+                          </button>
+                          <button type="button" class="btn" style="margin-left: -10px;"> <img src="forumPictures/down-arrow-download-svgrepo-com (1).svg" alt="arrow down"></button>
+                        </div>
+                        <p class="fw-bold ms-3">
+                          <a class="text-white text-decoration-none" href="#">Reply</a>
+                        </p>
+                      </div>
+                      <div class="dropup">
+                        <a href="#" class="text-white large" data-bs-toggle="dropdown"> 
+                          <i class="fa-solid fa-ellipsis"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                          <li><a href="#" class="dropdown-item text-bg-dark">Report</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>  
+                </div>
+              </div>
+            </div> 
+          </div>
+        </div>  
+        
+        <div class="end-of-post my-5 d-flex align-items-center justify-content-center">
+          <div class="spinner-border text-light"></div>   
+          <p class="ms-3">Reload to see more posts</p>
+        </div>
+        <!-- END OF FIRST POST -->
+      </section>
+      
+      <!-- END OF SECTION POST -->
+      
+
+      <!-- *  START OF ASIDE RECENT POSTS -->
+      <article>
+        <div class="toast show position-fixed">
+          <div class="toast-header" >
+            <strong class="me-auto">RECENT POSTS</strong>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="toast"></button>
+          </div>
+          <div class="toast-body">
+            <div class="top-post d-flex justify-content-between">
+              <div class="top-post-left d-flex">
+                <div class="post-left-img">
+                  <a href="#"><img class="rounded-pill me-2 pfp mt-3" src="forumPictures/chloe-pfp.jpg" alt="profile picture"></a>
+                </div>
+                <div class="post-left-text mt-3">
+                  <div class="post-left-top small">
+                    <a href="#" class="fw-bold">kluwe</a>
+                    <span>•</span>
+                    <a href="#" class="text-primary underline">Following</a>
+                  </div>
+                  <div class="post-left-buttom d-flex small">
+                    <a class="d-flex person-posted">BSIT Student</>
+                    <span class="mx-1">•</span>
+                    <p class="date-posted underline">1 day ago</p>
+                  </div>
+                </div>
+              </div>
+              
+            </div>
+            
+            <a href="#" class="text-white text-decoration-none">
+              <p class="underline mt-1">Is it true that good programmers do not use "else"?</p>
+            </a>
+
+          </div>
+          <p class="xsm text-secondary px-2">104 upvotes • 3 comments</p>
+          <hr>
+          <div class="toast-body">
+            <div class="top-post d-flex justify-content-between">
+              <div class="top-post-left d-flex">
+                <div class="post-left-img">
+                  <a href="#"><img class="rounded-pill me-2 pfp mt-3" src="forumPictures/mara-pfp.jpg" alt="profile picture"></a>
+                </div>
+                <div class="post-left-text mt-3">
+                  <div class="post-left-top small">
+                    <a href="#" class="fw-bold">kasheigh</a>
+                    <span>•</span>
+                    <a href="#" class="text-primary underline">Following</a>
+                  </div>
+                  <div class="post-left-buttom d-flex small">
+                    <a class="d-flex person-posted">Lives in Cork, Ireland
+                    <span class="mx-1">•</span><br>
+                    
+                  </div>
+                  <p class="dp-neg date-posted underline" style="margin-top: -5px;">2 days ago</p>
+                </div>
+              </div>
+              
+            </div>
+            <a href="#kasheigh-post" class="text-white text-decoration-none">
+              <p class="underline mt-1">Could C++ potentially surpass Java in usage due to its speed and capabilities</p>
+            </a>
+          </div>
+          <p class="xsm text-secondary px-2 mb-3">24 upvotes • 3 comments</p>
+        </div>
+      </article>
+      <!-- * END OF ASIDE RECENT POSTS -->
+    </main>  
+  </body>  
+  <script>
+    var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+    var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+      return new bootstrap.Tooltip(tooltipTriggerEl)
+    })
+
+    document.getElementById("toastbtn").onclick = function() {
+      var toastElList = [].slice.call(document.querySelectorAll('.toast'))
+      var toastList = toastElList.map(function(toastEl) {
+        return new bootstrap.Toast(toastEl)
+      })
+      toastList.forEach(toast => toast.show())
+    }
+    
+  </script>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+  <script>
+  $(document).ready(function(){
+    $("#more-one").click(function(event){
+        $(".hide-post-one").hide();
+    });
+
+    $("#more-two").click(function(event){
+        event.stopPropagation(); 
+        $(".hide-post-two").hide();
+    });
+
+    $("#fp-close-button").click(function(event){
+      $("#first-post").hide();
+    });
+    
+    $("#sp-close-button").click(function(event){
+      $("#second-post").hide();
+    });
+  });
+  </script>
+</html>

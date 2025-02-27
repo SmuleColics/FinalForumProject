@@ -1,0 +1,339 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+.left-header {
+  align-items: center;
+}
+
+#iHive-logo {
+  width: 40px;
+  height: 46px;
+}
+
+#iHive-logo-offcanvas {
+  width: 40px;
+  height: 36px;
+}
+
+#iHive-text {
+  font-weight: 500;
+  color: var(--ideaHive-color);
+}
+
+.navbar-brand {
+  font-size: 24px;
+}
+
+#search-bar {
+  padding-left: 32px;
+  background-color: var(--input-comment);
+  border-color: var(--header-color);
+  color: #fff;
+}
+
+.middle-header i {
+  color: var(--header-color);
+}
+
+header i, .live-host-icons {
+  font-size: 20px;
+}
+
+.xxl-icons {
+  font-size: 24px;
+}
+
+.right-header {
+  font-size: 14px;
+}
+
+.right-header img {
+  width: 32px;
+  margin-bottom: 6px;
+  position: relative;
+  left: -8px;
+}
+
+.right-header p {
+  margin: 0;
+}
+
+.custom-tooltip {
+  --bs-tooltip-bg: var(--bs-light);
+}
+
+.fa-bell {
+  position: relative;
+  left: -2px;
+  margin-left: 10px;
+}
+
+.custom-tooltip .tooltip-inner {
+  color: black;
+}
+
+/* *DROPDOWN HEADER */
+
+#messages-dropdown {
+  top: 54px;
+  left: -206px; 
+  width: 340px; 
+  background-color: #0a0a0a;
+}
+
+#notif-dropdown {
+  top: 54px;
+  left: -200px; 
+  width: 300px;
+  height: 260px; 
+  background-color: #0a0a0a;
+}
+
+#profile-dropdown {
+  top: 54px;
+  left: -150px; 
+  width: 204px;
+  height: 260px; 
+  background-color: #0a0a0a;
+}
+
+#messages-dropdown img, #notif-dropdown img {
+  width: 120px; 
+  left: 32%;
+}
+
+#start-new-button {
+  left: 29%;
+}
+
+/* *DROPDOWN HEADER END */
+
+/* ? START OF HOVER */
+
+#create-post-button:hover {
+  background-color: #808080;
+}
+
+#messenger-dropdown i:hover, #notifications-dropdown i:hover {
+  background-color: #808080;
+}
+
+
+input:hover {
+  background-color: #d3d3d3;
+}
+
+.forum-logo-name:hover {
+  cursor: pointer;
+}
+
+.icon {
+  margin: 0 4px;
+}
+
+#notifs .top-post-notif:hover {
+  background-color: #808080;
+  border-radius: 10px;
+}
+
+#notifs .top-post-notif {
+  margin-top: -7px;
+  padding-bottom: 12px;
+}  
+
+#profile-dropdown .dropdown-item:hover {
+  background-color: var(--input-comment)
+}
+/* * END OF HOVER */
+
+/* * START OF MODAL */
+
+.optional {
+  bottom: -15px;
+}
+
+.create-event-button {
+  bottom: -58px
+}
+
+.insert-file:hover {
+  background-color: #212529;
+}
+
+.prof-pic {
+  width: 32px;
+}
+
+.prof-pic-modal {
+  width: 24px;
+}
+
+textarea {
+  resize: none;
+}
+
+.choose-groups-top {
+  border-top-left-radius: 5px; 
+  border-top-right-radius: 5px;
+}
+
+.choose-groups-bottom {
+  border-bottom-left-radius: 5px;
+  border-bottom-right-radius: 5px;
+}
+
+/* * END OF MODAL */
+
+/* *START OF ASIDE */
+
+aside {   
+  padding-top: 70px;
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  z-index: 200;
+
+} 
+
+aside:hover, #canvas-body:hover {
+  overflow-y: scroll;
+  scrollbar-width: thin;
+  scrollbar-color: #393b3b #212529;
+}
+
+aside, #offcanvas {
+  width: 244px;
+  overflow-y: hidden;
+}
+
+#canvas-body {
+  overflow-y: hidden;
+}
+
+aside i {
+  font-size: 22px;
+}
+
+aside a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+aside > ul > li {
+  background-color: #212529;
+}
+
+aside .aside-items {
+  margin: 0 24px 1px 24px;
+  column-gap: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+}
+
+aside .aside-items:hover {
+  background-color: var(--post-color);
+  color: #fff;
+}
+
+.mt-neg {
+  margin-top: -2px;
+}
+
+.active {
+  background-color: var(--post-color);
+}
+
+.home {
+  margin-left: 10px;
+}
+
+.trending {
+  margin-left: 16px;
+}
+
+.live-forum {
+  margin-left: 11px;
+  position: relative;
+  top: -3px;
+}
+
+aside .divider {
+  border-bottom: 1px solid #888989;
+  margin: 2px 24px;
+  opacity: .4;
+}
+
+.aside-p {
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+
+#sidebar {
+  z-index: 100;
+}
+
+#sidebar-toggle {
+  z-index: 200;
+}
+
+.copyright a {
+  font-size: 12px;
+}
+
+.copyright span {
+  color: white;
+}
+
+.copyright a:hover {
+  text-decoration: underline;
+}
+
+/* *START OF OFFCANVAS */
+
+.offcanvas-body-top {
+  position: relative;
+  top: -6px;
+  left: -4px;
+}
+
+.offcanvas-body-top button {
+  font-size: 20px;
+  vertical-align: middle;
+}
+
+#offcanvas i {
+  font-size: 22px;
+}
+
+.offcanvas-body-bottom a {
+  font-size: 14px;
+}
+
+#offcanvas .aside-items:hover {
+  background-color: var(--post-color);
+  color: #fff;
+}
+
+#offcanvas .aside-items {
+  margin: 0 18px 1px 18px;
+  column-gap: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+}
+
+#offcanvas .divider {
+  border-bottom: 1px solid #888989;
+  margin: 2px 18px;
+  opacity: .4;
+}
+

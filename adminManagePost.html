@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iHive Manage Posts</title>
+    <!--START BOOTSTRAP LINK SCRIPT -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+    <!-- <link href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css" rel="stylesheet"> -->
+    <!--END BOOTSTRAP LINK SCRIPT -->
+    <!-- START FONT AWESOME LINK -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- END FONT AWESOME LINK -->
+    <!-- START GOOGLE ICON LINK-->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+    <!-- END GOOGLE ICON LINK -->
+    <link rel="stylesheet" href="forumCSS/forumHeader.css">
+    <link rel="stylesheet" href="forumCSS/forumMain.css">
+    <link rel="stylesheet" href="forumCSS/forumResponsive.css"> 
+    <link rel="icon" href="forumPictures/ideaHive-removebg-preview.png"> 
+    <link rel="stylesheet" href="forumCSS/forumAdmin.css"> 
+  </head>
+  <body class="bg-dark">
+
+    <header class="navbar fixed-top" style="background-color: var(--input-comment);">
+      <div id="nowrap" class="container-fluid d-flex flex-nowrap">
+
+        <div class="left-header align-items-center d-flex flex-nowrap"> 
+
+          <button id="bars-button" type="button" class="btn text-light d-xl-none" data-bs-toggle="offcanvas" data-bs-target="#offcanvas">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+
+          <div class="forum-logo-name d-flex flex-nowrap"  data-bs-toggle="tooltip" data-bs-placement="bottom" title="Go to iHive Admin" data-bs-custom-class="custom-tooltip">
+            <img id="iHive-logo" class="navbar-brand" src="forumPictures/ideaHive-removebg-preview.png" alt="iHive Logo">
+            <a id="iHive-text" href="#" class="navbar-brand"><span class="hide-admin-text">iHive</span> Admin</a>
+          </div>
+
+        </div>
+
+        <div class="right-header text-light d-flex flex-nowrap align-items-center me-2">
+          <div class="right-header-input me-2 position-relative">
+            <i class="fa-solid fa-magnifying-glass position-absolute text-secondary admin-search-icon"></i>
+            <input type="text" class="form-control text-bg-dark border-secondary" placeholder="Search">
+          </div>
+          <!-- ? NOTIFICATIONS -->
+          <div id="notifications-dropdown" class="dropdown position-relative"> 
+            <a href="#" class="icon text-light" data-bs-toggle="dropdown"><i class="fa-solid fa-bell p-2 rounded-pill ms-1" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Notifications" data-bs-custom-class="custom-tooltip" ></i></a>
+            <ul class="dropdown-menu position-absolute" id="notif-dropdown">
+              <h3 class="text-white text-center mb-5">Notifications</h3>
+              <div id="notifs" class="position-relative" style="top: -30px;">
+                <p class="text-light p-2 mx-2 my-1 rounded admin-notifs"><a href="#" class="admin-notif">Mike responded to your email</a></p>
+                <p class="text-light p-2 mx-2 my-1 rounded admin-notifs"><a href="#" class="admin-notif">You have 5 new tasks</a></p>
+                <p class="text-light p-2 mx-2 my-1 rounded admin-notifs"><a href="#" class="admin-notif">Jaymark Notads sent you an email</a></p>
+                <p class="text-light p-2 mx-2 my-1 rounded admin-notifs"><a href="#" class="admin-notif">Meeting scheduled at 5 p.m.</a></p>
+              </div>
+            </ul>
+          </div>
+          <!-- ? END OF NOTIFICATIONS -->
+
+          <!-- ? PROFILE PIC DROPDOWN -->
+          <div id="pfp-dropdown" class="dropdown position-relative"> 
+            <a href="#" data-bs-toggle="dropdown"><img class="rounded-pill ms-3 mt-1" src="forumPictures/profile-picture.jpg" data-bs-toggle="tooltip" data-bs-placement="bottom" title="See profile menu" data-bs-custom-class="custom-tooltip"></a>
+            <ul class="dropdown-menu position-absolute " id="profile-dropdown">
+              <li>
+                <a class="dropdown-item text-white d-flex my-2 py-2 " href="#">
+                  <div class="ps-2"><img class="rounded-pill align-self-start" src="forumPictures/profile-picture.jpg" alt="profile pic" style="width: 34px;"></div>
+                  <div class="d-flex flex-column small" style="margin-top: -4px;">
+                    <p class="large fw-semibold">View Profile</p>
+                    <p class="mt-neg text-secondary medium" style="margin-top: -4px;">Soyvasoy</p>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-item text-white d-flex my-2 py-2 align-items-center" href="#">
+                  <i class="fa-solid fa-question xxl-icons ms-2"></i>
+                  <p class="large fw-semibold" style="margin-left: 10px;">Help & Support</p>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-item text-white d-flex my-2 py-2 align-items-center" href="#">
+                  <i class="fa-solid fa-gear xxl-icons ms-2"></i>
+                  <p class="large fw-semibold" style="margin-left: 10px;">Settings</p>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-item text-white d-flex my-2 py-2 align-items-center" href="adminLogin.html">
+                  <i class="fa-solid fa-right-from-bracket xxl-icons ms-2"></i>
+                  <p class="large fw-semibold" style="margin-left: 10px;">Log out</p>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+      </div>
+    </header>
+    <!-- END OF HEADER -->
+    
+    <!-- START OF OFFCANVAS -->
+    <div id="offcanvas" class="offcanvas-xl offcanvas-start" id="offcanvas" style="width: 260px; background-color: var(--input-comment);">
+      <div class="offcanvas-body">
+        <div class="offcanvas-body-top d-flex align-items-center d-xl-none">
+          <button id="offcanvas-menu-button" type="button" class="btn text-light" data-bs-dismiss="offcanvas" data-bs-target="#offcanvas">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+          
+          <img id="iHive-logo-offcanvas" class="navbar-brand me-2" src="forumPictures/ideaHive-removebg-preview.png" alt="iHive Logo">
+          <a id="iHive-text" href="#" class="navbar-brand">iHive Admin</a>
+        </div>
+        <div class="offcanvas-body-bottom d-xl-none">
+          <div class="my-3">
+            <ul class="list-unstyled text-white">
+              <li>
+                <a href="forumAdmin.html">
+                  <div class="aside-items-admin">
+                    <span class="material-symbols-outlined">
+                    dashboard
+                  </span></i><span class="home">Dashboard</span></div>
+                </a>
+              </li>
+              <li>
+                <a href="adminUserProfile.html">
+                  <div    class="aside-items-admin">
+                    <span class="material-symbols-outlined">
+                      account_circle
+                    </span>
+                    <span class="user-profile">User Profile</span></div>
+                </a>
+              </li>
+              <li>
+                <a href="adminManagePost.html">
+                  <div id="admin-off-active" class="aside-items-admin"><span class="material-symbols-outlined">
+                    list_alt
+                    </span><span class="mp-offcanvas">Manage Posts</span></div>
+                </a>
+              </li>
+              <li>
+                <a href="adminManageAcc.html">
+                  <div class="aside-items-admin"><span class="material-symbols-outlined">
+                    manage_accounts
+                    </span><span class="mp-offcanvas">Manage Accounts</span></div>
+                </a>
+              </li>
+            </ul>
+          </div>   
+        </div>      
+      </div>
+    </div> 
+    <!-- END OF OFFCANVAS -->
+
+    <!-- START OF SIDEBAR -->
+    <aside class="h-100 overflow-auto" style="width: 260px; background-color: var(--input-comment)">
+      <div class="my-3">
+        <ul class="list-unstyled text-white">
+          <li>
+            <a href="forumAdmin.html">
+              <div class="aside-items-admin">
+                <span class="material-symbols-outlined">
+                  dashboard
+                </span>
+                <span class="home">Dashboard</span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="adminUserProfile.html">
+              <div class="aside-items-admin">
+                <span class="material-symbols-outlined">
+                account_circle
+                </span>
+                <span class="home">User Profile</span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="adminManagePost.html">
+              <div id="active-admin"  class="aside-items-admin"><span class="material-symbols-outlined">
+                list_alt
+                </span><span class="manage-posts">Manage Posts</span></div>
+            </a>
+          </li>
+          <li>
+            <a href="adminManageAcc.html">
+              <div class="aside-items-admin"><span class="material-symbols-outlined">
+                manage_accounts
+                </span><span class="manage-posts">Manage Accouts</span></div>
+            </a>
+          </li>
+        </ul>  
+      </div>  
+    </aside>
+    <!-- END OF SIDEBAR -->
+
+    <!-- START OF MAIN  -->
+    <main id="main" class="container-xxl bg-dark text-white px-4"> 
+      <div class="row g-3 my-4">
+        <div class="col bg-dark">
+          <div class="p-3 dashboard-one rounded">
+            <div class="manage-post-container p-3 rounded violet">
+              <p class="eighteen">User Posts</p>
+              <p class="fourteen">Recent posts of the users:</p>
+            </div>
+            <div class="table-responsive">
+              <table class="table table-dark table-hover mt-4">
+                <thead>
+                    <tr>
+                        <th scope="col"><span class="violet-text">#</span></th>
+                        <th scope="col"><span class="violet-text">Username</span></th>
+                        <th scope="col"><span class="violet-text">Post</span></th>
+                        <th scope="col"><span class="violet-text">Timestamp</span></th>
+                        <th scope="col"><span class="violet-text">Edit</span></th>
+                        <th scope="col"><span class="violet-text">Del</span></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">1</th>
+                        <td>SymonApilads</td>
+                        <td>This is my first post on this forum!</td>
+                        <td>2024-06-12 10:23:45</td>
+                        <td>
+                          <a href="#"><i class="fa-solid fa-pencil"></i></a>
+                        </td>
+                        <td>
+                          <a href="#" class="text"><i class="fa-solid fa-x text-danger me-3"></i></a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th scope="row">2</td>
+                        <td>JamesMangalinds</td>
+                        <td>Looking forward to learning from everyone.</td>
+                        <td>2024-06-12 11:15:30</td>
+                        <td>
+                          <a href="#"><i class="fa-solid fa-pencil"></i></a>
+                        </td>
+                        <td>
+                          <a href="#" class="text"><i class="fa-solid fa-x text-danger me-3"></i></a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th scope="row">3</th>
+                        <td>EisenMiku</td>
+                        <td>Does anyone have resources on frontend development?</td>
+                        <td>2024-06-12 12:00:00</td>
+                        <td>
+                          <a href="#"><i class="fa-solid fa-pencil"></i></a>
+                        </td>
+                        <td>
+                          <a href="#" class="text"><i class="fa-solid fa-x text-danger me-3"></i></a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th scope="row">4</th>
+                        <td>BINIGerald</td>
+                        <td>Happy to join this community!</td>
+                        <td>2024-06-12 12:45:22</td>
+                        <td>
+                          <a href="#"><i class="fa-solid fa-pencil"></i></a>
+                        </td>
+                        <td>
+                          <a href="#" class="text"><i class="fa-solid fa-x text-danger me-3"></i></a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th scope="row">5</th>
+                        <td>AliceWonderson</td>
+                        <td>Excited to share my projects here.</td>
+                        <td>2024-06-12 13:10:11</td>
+                        <td>
+                          <a href="#"><i class="fa-solid fa-pencil"></i></a>
+                        </td>
+                        <td>
+                          <a href="#" class="text"><i class="fa-solid fa-x text-danger me-3"></i></a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th scope="row">6</th>
+                        <td>JohnDoe</td>
+                        <td>Can anyone help with backend issues?</td>
+                        <td>2024-06-12 14:05:55</td>
+                        <td>
+                          <a href="#"><i class="fa-solid fa-pencil"></i></a>
+                        </td>
+                        <td>
+                          <a href="#" class="text"><i class="fa-solid fa-x text-danger me-3"></i></a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th scope="row">7</th>
+                        <td>JaneSmith</td>
+                        <td>Just finished a new graphic design, feedback welcome!</td>
+                        <td>2024-06-12 15:22:13</td>
+                        <td>
+                          <a href="#"><i class="fa-solid fa-pencil"></i></a>
+                        </td>
+                        <td>
+                          <a href="#" class="text"><i class="fa-solid fa-x text-danger me-3"></i></a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th scope="row">8</th>
+                        <td>TomHardy</td>
+                        <td>Any tips on improving coding skills?</td>
+                        <td>2024-06-12 16:00:45</td>
+                        <td>
+                          <a href="#"><i class="fa-solid fa-pencil"></i></a>
+                        </td>
+                        <td>
+                          <a href="#" class="text"><i class="fa-solid fa-x text-danger me-3"></i></a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th scope="row">9</th>
+                        <td>LindaFox</td>
+                        <td>Sharing my journey into web development.</td>
+                        <td>2024-06-12 17:12:34</td>
+                        <td>
+                          <a href="#"><i class="fa-solid fa-pencil"></i></a>
+                        </td>
+                        <td>
+                          <a href="#" class="text"><i class="fa-solid fa-x text-danger me-3"></i></a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th scope="row">10</th>
+                        <td>ChrisPine</td>
+                        <td>Let's collaborate on projects!</td>
+                        <td>2024-06-12 18:09:22</td>
+                        <td>
+                          <a href="#"><i class="fa-solid fa-pencil"></i></a>
+                        </td>
+                        <td>
+                          <a href="#" class="text"><i class="fa-solid fa-x text-danger me-3"></i></a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+           </div>
+        </div>
+      </div>
+    </main>
+  <!-- END OF MAIN -->
+  </body>  
+  <script>
+    var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+    var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+      return new bootstrap.Tooltip(tooltipTriggerEl)
+    })
+  </script>
+</html>

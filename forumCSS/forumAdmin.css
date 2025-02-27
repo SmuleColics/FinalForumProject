@@ -1,0 +1,115 @@
+.user-profile, .manage-posts, .mp-offcanvas {
+  padding-left: 10px;
+}
+
+.admin-search-icon {
+  top: 10px;
+  left: 6px;
+}
+
+.right-header-input input {
+  padding-left: 28px;
+}
+
+.icons-bg {
+  height: 86px;
+  width: 86px;
+}
+
+
+.icons-bg i {
+  font-size: 48px;
+}
+
+.fourteen {
+  font-size: 14px;
+  color: var(--light-gray);
+}
+
+.twenty-five {
+  font-size: 25px;
+  color: var(--light-gray);
+}
+
+.twelve {
+  font-size: 12px;
+  color: var(--light-gray);
+}
+
+.eighteen {
+  font-size: 18px;
+}
+
+
+/* ? COLORS */
+
+:root {
+  --light-gray: #999999;
+  --orange: #FFA500;
+  --violet: #663399;
+  --green:  #128a12;
+}
+
+.orange {
+  background-color: var(--orange);
+}
+
+.orange-text {
+  color: var(--orange);
+}
+
+.violet {
+  background-color: var(--violet);
+}
+
+.violet-text {
+  color: var(--violet);
+}
+
+.green {
+  background-color: var(--green);
+}
+
+.dashboard-one {
+  background-color: var(--add-comment);
+}
+
+.admin-notif {
+  color: var(--light-gray);
+}
+
+.admin-notifs {
+  color: #999999;
+}
+
+.admin-notifs:hover {
+  background-color: var(--violet);
+  color: #fff;
+}
+
+#active-admin, #admin-off-active {
+  background-color: var(--violet);
+}
+
+.active-admins:hover {
+  background-color: var(--violet);
+}
+
+.aside-items-admin {
+  margin: 0 24px 1px 24px;
+  column-gap: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.aside-items-admin:hover {
+  background-color: var(--violet);
+  color: #fff;
+}
+
+.user-profile-button {
+  background-color: #663399;
+}
+
